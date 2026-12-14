@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gao7211.github.io/alphasift/sitemap.xml
