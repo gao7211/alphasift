@@ -1,0 +1,28 @@
+{
+  "schema_version": 3,
+  "run_id": "db8482a54aab",
+  "strategy": "global_value",
+  "market": "jp",
+  "strategy_version": "1.1",
+  "strategy_category": "value",
+  "created_at": "2026-12-18T11:11:22.209196+00:00",
+  "picks": 5,
+  "snapshot_count": 769,
+  "after_filter_count": 424,
+  "snapshot_source": "yahoo_screener",
+  "source_error_count": 0,
+  "source_errors": [],
+  "degradation_count": 0,
+  "degradation": [],
+  "llm_ranked": false,
+  "llm_coverage": null,
+  "daily_enriched": false,
+  "daily_enrich_count": 0,
+  "daily_source_counts": {},
+  "daily_quality_flag_counts": {},
+  "post_analyzers": [
+    "scorecard"
+  ],
+  "path": "track/data/runs/db8482a54aab.json",
+  "report_path": "track/data/runs/db8482a54aab.md"
+}
