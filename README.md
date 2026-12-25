@@ -2,7 +2,7 @@
 
 Every trading day after the close, a GitHub Action runs each built-in strategy with `--no-llm --save-run` and commits the saved run here. Picks are never edited afterwards; the git history is the timestamped record. Each pick is then measured at T+5 / T+10 / T+20 trading days against its market benchmark.
 
-**Dashboard:** https://alphasift.zhulinsen.tech/ · Code: [ZhuLinsen/alphasift](https://github.com/ZhuLinsen/alphasift) · Updated 2026-12-24T23:10:50+00:00 · 153 saved runs
+**Dashboard:** https://alphasift.zhulinsen.tech/ · Code: [ZhuLinsen/alphasift](https://github.com/ZhuLinsen/alphasift) · Updated 2026-12-25T11:12:08+00:00 · 164 saved runs
 
 > For research only, not investment advice. From 2026-11-21, entry uses `next_open` (explicitly tracking one-price limit-up untradable blocks); legacy pre-switch runs used signal-day `close`. Returns deduct round-trip costs, ignore dividends, and small samples are noisy.
 
@@ -10,19 +10,19 @@ Every trading day after the close, a GitHub Action runs each built-in strategy w
 
 | Market | Strategy | Runs | T+5 n | T+5 excess | T+5 beat | T+20 n | T+20 excess | T+20 beat |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| cn | 均衡多因子 | 9 | 20 | -0.52% | 45% | 0 | – | – |
-| cn | 蓝筹收益质量 | 9 | 20 | +1.31% | 65% | 0 | – | – |
-| cn | 资金热度 | 9 | 20 | -3.30% | 35% | 0 | – | – |
-| cn | 双低选股 | 9 | 20 | +1.38% | 60% | 0 | – | – |
-| cn | 低波质量 | 9 | 20 | +0.04% | 50% | 0 | – | – |
-| cn | 趋势质量 | 9 | 20 | +0.86% | 35% | 0 | – | – |
-| cn | 超跌反转 | 9 | 20 | +0.42% | 45% | 0 | – | – |
-| cn | 稳健价值 | 9 | 20 | +1.77% | 60% | 0 | – | – |
-| cn | 缩量回踩 | 9 | 20 | -1.12% | 40% | 0 | – | – |
-| cn | 放量突破 | 9 | 13 | -0.99% | 31% | 0 | – | – |
+| cn | 均衡多因子 | 10 | 25 | +0.27% | 52% | 0 | – | – |
+| cn | 蓝筹收益质量 | 10 | 25 | +1.51% | 68% | 0 | – | – |
+| cn | 资金热度 | 10 | 25 | -2.26% | 40% | 0 | – | – |
+| cn | 双低选股 | 10 | 25 | +1.60% | 64% | 0 | – | – |
+| cn | 低波质量 | 10 | 25 | +0.43% | 60% | 0 | – | – |
+| cn | 趋势质量 | 10 | 25 | +0.05% | 32% | 0 | – | – |
+| cn | 超跌反转 | 10 | 25 | +0.04% | 44% | 0 | – | – |
+| cn | 稳健价值 | 10 | 25 | +2.82% | 68% | 0 | – | – |
+| cn | 缩量回踩 | 10 | 25 | -0.51% | 48% | 0 | – | – |
+| cn | 放量突破 | 10 | 18 | +1.43% | 44% | 0 | – | – |
 | hk | 全球低估值 | 9 | 20 | +1.48% | 70% | 0 | – | – |
 | in | 全球低估值 | 9 | 20 | +0.19% | 55% | 0 | – | – |
-| jp | 全球低估值 | 9 | 20 | +0.59% | 50% | 0 | – | – |
+| jp | 全球低估值 | 10 | 20 | +0.59% | 50% | 0 | – | – |
 | kr | 全球低估值 | 9 | 20 | -0.95% | 35% | 0 | – | – |
 | tw | 全球低估值 | 9 | 20 | +1.14% | 70% | 0 | – | – |
 | us | 全球低估值 | 9 | 20 | +1.21% | 70% | 0 | – | – |
@@ -30,7 +30,7 @@ Every trading day after the close, a GitHub Action runs each built-in strategy w
 
 ## Latest session
 
-- **asia** finished 2026-12-24T11:20:16+00:00: 15/15 strategies ok
+- **asia** finished 2026-12-25T11:11:12+00:00: 11/11 strategies ok (4 skipped)
 - **us** finished 2026-12-24T23:10:34+00:00: 2/2 strategies ok
 
 Raw runs: [`data/runs/`](data/runs) · derived site data: [`site/`](site)
