@@ -2,7 +2,7 @@
 
 Every trading day after the close, a GitHub Action runs each built-in strategy with `--no-llm --save-run` and commits the saved run here. Picks are never edited afterwards; the git history is the timestamped record. Each pick is then measured at T+5 / T+10 / T+20 trading days against its market benchmark.
 
-**Dashboard:** https://alphasift.zhulinsen.tech/ · Code: [ZhuLinsen/alphasift](https://github.com/ZhuLinsen/alphasift) · Updated 2026-12-25T11:12:08+00:00 · 164 saved runs
+**Dashboard:** https://alphasift.zhulinsen.tech/ · Code: [ZhuLinsen/alphasift](https://github.com/ZhuLinsen/alphasift) · Updated 2026-12-25T23:00:42+00:00 · 164 saved runs
 
 > For research only, not investment advice. From 2026-11-21, entry uses `next_open` (explicitly tracking one-price limit-up untradable blocks); legacy pre-switch runs used signal-day `close`. Returns deduct round-trip costs, ignore dividends, and small samples are noisy.
 
@@ -31,6 +31,6 @@ Every trading day after the close, a GitHub Action runs each built-in strategy w
 ## Latest session
 
 - **asia** finished 2026-12-25T11:11:12+00:00: 11/11 strategies ok (4 skipped)
-- **us** finished 2026-12-24T23:10:34+00:00: 2/2 strategies ok
+- **us** finished 2026-12-25T23:00:37+00:00: 0/0 strategies ok (2 skipped)
 
 Raw runs: [`data/runs/`](data/runs) · derived site data: [`site/`](site)
